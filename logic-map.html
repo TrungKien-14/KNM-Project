@@ -68,7 +68,7 @@ summary{cursor:pointer;color:var(--mut)}
 
 /* Player (Console Preview) view */
 .player-wrap{display:none;max-width:960px;margin:20px auto;padding:0 16px 32px}
-.console-shell{background:#12151f;color:#eef2ff;border:4px solid #303952;border-radius:16px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,.35);font-family:"Consolas","Courier New",monospace}
+.console-shell{background:#12151f;color:#eef2ff;border:4px solid #303952;border-radius:16px;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,.35);font-family:system-ui,"Segoe UI",Roboto,sans-serif}
 .console-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding-bottom:12px;border-bottom:2px solid #262e45}
 .console-tag{background:#1e263b;border:2px solid #4b6584;padding:4px 10px;font-size:12px;color:#74b9ff;font-weight:700;letter-spacing:.04em}
 .hud-bars{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;flex:1 1 460px}
@@ -99,7 +99,7 @@ summary{cursor:pointer;color:var(--mut)}
 @keyframes hudShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-4px)}45%{transform:translateX(4px)}70%{transform:translateX(-2px)}}
 @keyframes hudPop{0%{transform:scale(1)}45%{transform:scale(1.03)}100%{transform:scale(1)}}
 @keyframes slideIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-.ckey{background:#facc15;color:#0f172a;font-family:"Consolas",monospace;font-weight:700;padding:1px 7px;font-size:13px;flex-shrink:0}
+.ckey{background:#facc15;color:#0f172a;font-family:system-ui,"Segoe UI",Roboto,sans-serif;font-weight:700;padding:1px 7px;font-size:13px;flex-shrink:0}
 .console-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-top:12px;font-size:12px;color:#94a3b8}
 .cmini{background:#1e263b;border:1.5px solid #475569;color:#e2e8f0;padding:5px 10px;cursor:pointer;font:inherit}
 .cmini:hover{border-color:#94a3b8}
